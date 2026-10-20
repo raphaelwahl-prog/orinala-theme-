@@ -3,6 +3,12 @@
 Shopify > Paramètres > Politiques. Colle chaque bloc dans la page correspondante.
 Tout est déjà en HTML simple : colle tel quel dans l'éditeur (mode code si besoin).
 
+Les titres anglais ci-dessous sont les noms officiels des pages. En face,
+le nom de la page telle qu'elle s'appelle chez toi dans l'admin Shopify.
+Ton admin est en français, donc les pages y portent un nom français — mais
+la boutique, elle, est en anglais : c'est le titre anglais que voient tes
+clients. Tu n'as rien à renommer.
+
 SIRET rempli : 130 386 998 00012
 Restent 2 trous que je ne peux pas inventer, marqués [TO COMPLETE] :
   - le numéro RCS (si tu n'es pas inscrit au RCS, supprime la ligne)
@@ -10,13 +16,13 @@ Restent 2 trous que je ne peux pas inventer, marqués [TO COMPLETE] :
 
 ---
 
-## 1. Contact information
+## 1. Contact information  →  page Shopify : « Contact »
 
 <p>Trading name: Onirala<br>Email: ecommercebasti@proton.me<br>Address: 47 Rue Vivienne, 75002 Paris, France<br>Phone: +33 7 67 24 33 96<br>SIRET number: 130 386 998 00012<br>VAT: VAT not applicable, article 293 B of the French General Tax Code</p>
 
 ---
 
-## 2. Legal notice
+## 2. Legal notice  →  page Shopify : « Mentions légales »
 
 <p>Trading name: Onirala<br>Legal name: Raphael Wahl - sole trader (entreprise individuelle)<br>Email: ecommercebasti@proton.me<br>Registered office: 47 Rue Vivienne, 75002 Paris, France<br>Phone: +33 7 67 24 33 96<br>SIRET number: 130 386 998 00012<br>Trade register (RCS): [TO COMPLETE]<br>VAT: VAT not applicable, article 293 B of the French General Tax Code<br>Publication director: Raphael Wahl</p>
 <p>Hosting</p>
@@ -36,7 +42,7 @@ Restent 2 trous que je ne peux pas inventer, marqués [TO COMPLETE] :
 
 ---
 
-## 3. Privacy policy
+## 3. Privacy policy  →  page Shopify : « Politique de confidentialité »
 
 <p>Onirala operates this store and website, including all information, content, features, tools, products and related Services, in order to offer you a personalised shopping experience (the "Services"). Onirala is powered by Shopify, which enables us to provide the Services to you. This privacy policy describes how we collect, use and disclose your personal information when you visit, use or make a purchase or other transaction, or otherwise communicate with us.</p>
 <p>Please read this privacy policy carefully. By using and accessing the Services, you acknowledge that you have read this policy and understand the collection, use and disclosure of your data as described below.</p>
@@ -70,7 +76,7 @@ Restent 2 trous que je ne peux pas inventer, marqués [TO COMPLETE] :
 
 ---
 
-## 4. Refund policy
+## 4. Refund policy  →  page Shopify : « Politique de remboursement »
 
 <p>We operate a 30-day return policy: you have 30 days after receiving your item to request a return.</p>
 <p>To be eligible for a return, your item must be in the same condition in which you received it: unused, with its tags, and in its original packaging. You will also need the receipt or proof of purchase.</p>
@@ -104,7 +110,7 @@ Restent 2 trous que je ne peux pas inventer, marqués [TO COMPLETE] :
 
 ---
 
-## 5. Shipping policy
+## 5. Shipping policy  →  page Shopify : « Expédition »
 
 <p>Order processing</p>
 <p>All orders are processed within 24 to 48 business hours of payment. Orders placed on weekends or public holidays are processed on the next business day.</p>
@@ -125,7 +131,7 @@ Restent 2 trous que je ne peux pas inventer, marqués [TO COMPLETE] :
 
 ---
 
-## 6. Terms of sale
+## 6. Terms of sale  →  page Shopify : « Conditions générales de vente »
 
 <p>By placing an order on Onirala, you accept our terms of service, our privacy policy, our shipping policy and our refund policy.</p>
 <p>Prices are shown in euros, inclusive of tax where applicable, excluding any shipping costs, which are displayed before you confirm your order. An order is only firm once it has been confirmed by Onirala and payment has been received.</p>
@@ -135,7 +141,7 @@ Restent 2 trous que je ne peux pas inventer, marqués [TO COMPLETE] :
 
 ---
 
-## 7. Terms of service
+## 7. Terms of service  →  page Shopify : « Conditions d'utilisation »
 
 <p>Welcome to Onirala. The terms "we", "us" and "our" refer to Onirala. Onirala operates this store and website, including all information, content, features, tools, products and related services (the "Services"). Onirala is powered by Shopify, which enables us to provide the Services to you.</p>
 <p>The terms below, together with the policies referred to in them (these "Terms of Service"), describe your rights and responsibilities when you use the Services. Please read them carefully: they contain important information about your legal rights, including disclaimers and limitations of liability.</p>
